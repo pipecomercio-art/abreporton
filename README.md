@@ -1,4 +1,6 @@
-# AbrePortón
+# WIDGET SAFECARD
+
+> Prototipo no oficial. No está hecho, respaldado ni autorizado por Safecard, y no se conecta a sus sistemas. "Safecard" es marca de su titular.
 
 Widget Android de un toque para abrir un portón, con huella o PIN. Requiere Android 11 o superior.
 

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AbrePortón</string>
+    <string name="app_name">WIDGET SAFECARD</string>
     <string name="widget_name">Botón del portón</string>
     <string name="widget_desc">Abre tu portón desde la pantalla de inicio, con huella o PIN.</string>
 </resources>
